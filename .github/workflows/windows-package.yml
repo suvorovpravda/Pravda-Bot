@@ -133,7 +133,7 @@ jobs:
         run: |
           cargo install tauri-cli --version '=2.12.4' --locked
           if ($LASTEXITCODE -ne 0) { throw 'Tauri CLI install failed' }
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7
         with:
           node-version: '22'
       - name: Test updater signature verification with the official Tauri signer
@@ -839,7 +839,7 @@ jobs:
           Write-Host 'PASS standalone Doctor and preproduction Harness synthetic smoke'
       # Match native WebView2/EdgeDriver on the same Windows image as security E2E.
       - uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec  # stable
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7
         with:
           node-version: '22'
       - name: Check installed GUI acceptance script syntax
