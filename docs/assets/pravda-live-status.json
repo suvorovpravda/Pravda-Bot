@@ -1,8 +1,8 @@
 {
   "schema": "PRAVDA-STATUS-v1",
   "source_sha": "93dd42975846c3dd15d516492c7224a098e8b781",
-  "latest_evidence_at": "2026-12-22T14:08:12Z",
-  "refreshed_at_utc": "2026-12-23T07:53:09.828Z",
+  "latest_evidence_at": "2026-12-23T13:53:53Z",
+  "refreshed_at_utc": "2026-12-23T13:54:07.620Z",
   "historical": {
     "rows": [
       {
@@ -145,8 +145,8 @@
       "kind": "required",
       "state": "FAIL",
       "sha": "93dd429758",
-      "url": "https://github.com/suvorovpravda/Pravda-Bot/actions/runs/51077848848",
-      "observedAt": "2026-12-22T14:08:12Z"
+      "url": "https://github.com/suvorovpravda/Pravda-Bot/actions/runs/51348914300",
+      "observedAt": "2026-12-23T13:53:53Z"
     }
   ],
   "open_prs": 4,
